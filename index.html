@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adiós a la Gastritis - El Método del Tío Frank | Kleiner Suarez</title>
+    <meta name="description" content="Descubre cómo eliminar la gastritis de forma natural con el método del Tío Frank. 12 capítulos, plan de comidas, kit de limpieza y más.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #059669;
+            --primary-dark: #047857;
+            --primary-light: #d1fae5;
+            --accent: #f59e0b;
+            --accent-dark: #d97706;
+            --dark: #1f2937;
+            --gray: #6b7280;
+            --light: #f9fafb;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+            background: var(--white);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero-sub {
+            font-size: clamp(16px, 2.5vw, 20px);
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 32px;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent);
+            color: var(--dark);
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.4);
+        }
+
+        .hero-cta:hover {
+            background: var(--accent-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(245, 158, 11, 0.5);
+        }
+
+        .hero-price {
+            margin-top: 24px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        .hero-price strong {
+            font-size: 28px;
+            color: var(--accent);
+        }
+
+        /* URGENCY */
+        .urgency {
+            background: #fef3c7;
+            border: 2px solid var(--accent);
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+            margin: -20px 20px 40px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .urgency p {
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .urgency span {
+            color: #dc2626;
+        }
+
+        /* PROBLEM */
+        .problem {
+            padding: 60px 20px;
+            background: var(--light);
+        }
+
+        .problem h2 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 32px;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .problem-item {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .problem-item .icon {
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .problem-item p {
+            font-size: 15px;
+            color: var(--gray);
+        }
+
+        .problem-item p strong {
+            color: var(--dark);
+        }
+
+        /* SOLUTION */
+        .solution {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .solution h2 {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .solution p {
+            font-size: 17px;
+            color: var(--gray);
+            max-width: 650px;
+            margin: 0 auto 40px;
+        }
+
+        .book-preview {
+            background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+            border-radius: 16px;
+            padding: 40px 20px;
+            margin-bottom: 40px;
+        }
+
+        .book-preview h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--primary-dark);
+        }
+
+        .chapters {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .chapter {
+            background: white;
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+        }
+
+        .chapter-num {
+            background: var(--primary);
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        /* BENEFITS */
+        .benefits {
+            padding: 60px 20px;
+            background: var(--light);
+        }
+
+        .benefits h2 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 32px;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .benefit {
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .benefit .icon {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .benefit h3 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .benefit p {
+            font-size: 14px;
+            color: var(--gray);
+        }
+
+        /* TESTIMONIALS */
+        .testimonials {
+            padding: 60px 20px;
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 32px;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .testimonial {
+            background: var(--light);
+            padding: 24px;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .testimonial p {
+            font-size: 15px;
+            font-style: italic;
+            margin-bottom: 12px;
+            color: var(--dark);
+        }
+
+        .testimonial .author {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--gray);
+        }
+
+        .stars {
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        /* GUARANTEE */
+        .guarantee {
+            padding: 40px 20px;
+            background: var(--primary-light);
+            text-align: center;
+        }
+
+        .guarantee-icon {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        .guarantee h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .guarantee p {
+            font-size: 15px;
+            color: var(--gray);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* CTA FINAL */
+        .cta-final {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+        }
+
+        .cta-final h2 {
+            font-size: 32px;
+            font-weight: 900;
+            margin-bottom: 16px;
+        }
+
+        .cta-final p {
+            font-size: 17px;
+            opacity: 0.9;
+            margin-bottom: 24px;
+        }
+
+        .cta-final .price-box {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+            display: inline-block;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .cta-final .price-old {
+            text-decoration: line-through;
+            opacity: 0.7;
+            font-size: 18px;
+        }
+
+        .cta-final .price-new {
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--accent);
+        }
+
+        .cta-final .price-note {
+            font-size: 14px;
+            opacity: 0.8;
+            margin-top: 4px;
+        }
+
+        /* SOCIAL */
+        .social-section {
+            padding: 40px 20px;
+            background: var(--light);
+            text-align: center;
+        }
+
+        .social-section h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .social-section p {
+            font-size: 14px;
+            color: var(--gray);
+            margin-bottom: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 16px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .social-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .social-link.instagram {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            color: white;
+        }
+
+        .social-link.whatsapp {
+            background: #25d366;
+            color: white;
+        }
+
+        .social-link.youtube {
+            background: #ff0000;
+            color: white;
+        }
+
+        .social-link.tiktok {
+            background: #000;
+            color: white;
+        }
+
+        .social-link.facebook {
+            background: #1877f2;
+            color: white;
+        }
+
+        /* AUTHOR */
+        .author-section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .author-section h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .author-section p {
+            font-size: 15px;
+            color: var(--gray);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* FAQ */
+        .faq {
+            padding: 60px 20px;
+            background: var(--light);
+        }
+
+        .faq h2 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 32px;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .faq-question {
+            padding: 16px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s;
+        }
+
+        .faq-question:hover {
+            background: var(--light);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .faq-item.active .faq-question::after {
+            content: '-';
+        }
+
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s;
+            font-size: 14px;
+            color: var(--gray);
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 0 20px 16px;
+            max-height: 200px;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: var(--dark);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            .hero { padding: 40px 16px; }
+            .hero-cta { font-size: 16px; padding: 14px 24px; }
+            .cta-final .price-new { font-size: 36px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">📖 Libro Digital - Entrega Inmediata</div>
+            <h1>Adiós a la <span>Gastritis</span></h1>
+            <p class="hero-sub">El método natural del Tío Frank que ya ayudó a miles a eliminar la gastritis sin medicamentos costosos ni dietas imposibles.</p>
+            <a href="#comprar" class="hero-cta">🛒 ¡Quiero el Libro Ahora!</a>
+            <p class="hero-price">Solo <strong>$19.99 USD</strong> · Acceso inmediato</p>
+        </div>
+    </section>
+
+    <!-- URGENCY -->
+    <div class="urgency">
+        <p>🔥 <span>Oferta limitada</span> - Precio especial de lanzamiento. Incluye comunidad privada GRATIS.</p>
+    </div>
+
+    <!-- PROBLEM -->
+    <section class="problem">
+        <h2>¿Te suena familiar?</h2>
+        <div class="problem-grid">
+            <div class="problem-item">
+                <span class="icon">😣</span>
+                <p><strong>Ardor constante</strong> que no te deja vivir tranquilo ni disfrutar de la comida.</p>
+            </div>
+            <div class="problem-item">
+                <span class="icon">💊</span>
+                <p><strong>Medicamentos caros</strong> que solo disimulan el problema pero no lo solucionan.</p>
+            </div>
+            <div class="problem-item">
+                <span class="icon">🚫</span>
+                <p><strong>Dietas imposibles</strong> que te quitan el placer de comer lo que te gusta.</p>
+            </div>
+            <div class="problem-item">
+                <span class="icon">😰</span>
+                <p><strong>Ansiedad y estrés</strong> que empeoran los síntomas cada día más.</p>
+            </div>
+            <div class="problem-item">
+                <span class="icon">😴</span>
+                <p><strong>Noches sin dormir</strong> por el dolor y la incomodidad estomacal.</p>
+            </div>
+            <div class="problem-item">
+                <span class="icon">🔄</span>
+                <p><strong>Efecto rebote</strong> cuando dejas las pastillas, todo vuelve igual o peor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUTION -->
+    <section class="solution">
+        <h2>La solución está en este libro</h2>
+        <p>El Tío Frank descubrió un método natural que ataca la raíz de la gastritis. Ahora lo compartimos contigo con todo lo que necesitas para sanar de verdad.</p>
+
+        <div class="book-preview">
+            <h3>📚 Contenido del Libro</h3>
+            <div class="chapters">
+                <div class="chapter"><span class="chapter-num">1</span> Qué es la gastritis</div>
+                <div class="chapter"><span class="chapter-num">2</span> Causas reales</div>
+                <div class="chapter"><span class="chapter-num">3</span> Diagnóstico</div>
+                <div class="chapter"><span class="chapter-num">4</span> Alimentos prohibidos</div>
+                <div class="chapter"><span class="chapter-num">5</span> Alimentos sanadores</div>
+                <div class="chapter"><span class="chapter-num">6</span> Remedios naturales</div>
+                <div class="chapter"><span class="chapter-num">7</span> Plan de comidas</div>
+                <div class="chapter"><span class="chapter-num">8</span> Manejo del estrés</div>
+                <div class="chapter"><span class="chapter-num">9</span> Ejercicios digestivos</div>
+                <div class="chapter"><span class="chapter-num">10</span> Kit de limpieza</div>
+                <div class="chapter"><span class="chapter-num">11</span> Diario de avance</div>
+                <div class="chapter"><span class="chapter-num">12</span> Prevención total</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+        <h2>¿Qué incluye tu compra?</h2>
+        <div class="benefits-grid">
+            <div class="benefit">
+                <div class="icon">📖</div>
+                <h3>Libro Completo</h3>
+                <p>12 capítulos con todo el método paso a paso, en formato PDF digital.</p>
+            </div>
+            <div class="benefit">
+                <div class="icon">🍽️</div>
+                <h3>Plan de Comidas</h3>
+                <p>Menú semanal completo con recetas fáciles y económicas.</p>
+            </div>
+            <div class="benefit">
+                <div class="icon">🧹</div>
+                <h3>Kit de Limpieza</h3>
+                <p>Protocolo de limpieza gástrica natural y efectivo.</p>
+            </div>
+            <div class="benefit">
+                <div class="icon">📝</div>
+                <h3>Diario Real</h3>
+                <p>Seguimiento diario para que veas tu progreso semana a semana.</p>
+            </div>
+            <div class="benefit">
+                <div class="icon">👥</div>
+                <h3>Comunidad Privada</h3>
+                <p>Grupo exclusivo de WhatsApp para apoyo y consultas.</p>
+            </div>
+            <div class="benefit">
+                <div class="icon">⚡</div>
+                <h3>Acceso Inmediato</h3>
+                <p>Descarga el libro al instante después de tu compra.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <h2>Lo que dicen los lectores</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Después de años con gastritis, en 3 semanas sentí un cambio increíble. El plan de comidas es fácil de seguir y los remedios naturales funcionan de verdad."</p>
+                <div class="author">— María G., 45 años</div>
+            </div>
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Ya no tomo omeprazol todos los días. El método del Tío Frank me cambió la vida. Lo recomiendo al 100%."</p>
+                <div class="author">— Carlos R., 52 años</div>
+            </div>
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Lo mejor es la comunidad de WhatsApp. Hay gente que te apoya y resuelve dudas. El libro es muy claro y práctico."</p>
+                <div class="author">— Ana P., 38 años</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GUARANTEE -->
+    <section class="guarantee">
+        <div class="guarantee-icon">🛡️</div>
+        <h3>Garantía de Satisfacción</h3>
+        <p>Si no ves resultados en 30 días, te devolvemos tu dinero. Sin preguntas, sin complicaciones.</p>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final" id="comprar">
+        <div class="container">
+            <h2>¿Listo para decir Adiós a la Gastritis?</h2>
+            <p>Empieza hoy tu camino hacia una vida sin dolor estomacal.</p>
+            <div class="price-box">
+                <div class="price-old">$39.99 USD</div>
+                <div class="price-new">$19.99 USD</div>
+                <div class="price-note">Pago único · Acceso de por vida</div>
+            </div>
+            <br>
+            <a href="https://pay.hotmart.com/TU-PRODUCTO-AQUI" class="hero-cta" target="_blank">🛒 Comprar Ahora en Hotmart</a>
+            <p style="margin-top: 16px; font-size: 13px; opacity: 0.8;">Pago seguro con Hotmart · Tarjeta, PayPal, transferencia</p>
+        </div>
+    </section>
+
+    <!-- AUTHOR -->
+    <section class="author-section">
+        <h3>Sobre el Autor</h3>
+        <p><strong>Kleiner Suarez</strong> emprendedor ecuatoriano y creador de contenido. Compromido con llevar soluciones naturales y accesibles a quienes sufren de gastritis.</p>
+    </section>
+
+    <!-- SOCIAL -->
+    <section class="social-section">
+        <h3>Síguenos en Redes Sociales</h3>
+        <p>Contenido diario, tips de salud y novedades de nuestras marcas.</p>
+        <div class="social-links">
+            <a href="https://instagram.com/k95tatto" class="social-link instagram" target="_blank">📸 @k95tatto</a>
+            <a href="https://instagram.com/jkstudiomb" class="social-link instagram" target="_blank">💁 @jkstudiomb</a>
+            <a href="https://instagram.com/kleinersuarezmvo" class="social-link instagram" target="_blank">📚 @kleinersuarezmvo</a>
+            <a href="https://instagram.com/saludporelcafe" class="social-link instagram" target="_blank">☕ @saludporelcafe</a>
+            <a href="https://wa.me/593985037366" class="social-link whatsapp" target="_blank">💬 WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <h2>Preguntas Frecuentes</h2>
+        <div class="faq-item">
+            <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">¿En qué formato viene el libro?</div>
+            <div class="faq-answer">El libro viene en formato PDF digital que puedes leer en tu celular, tablet o computadora. Se envía inmediatamente después del pago.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">¿Funciona para gastritis crónica?</div>
+            <div class="faq-answer">Sí, el método está diseñado para todo tipo de gastritis. Incluye un plan progresivo que se adapta a tu nivel de severidad.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">¿Puedo pagar con tarjeta?</div>
+            <div class="faq-answer">Sí, Hotmart acepta tarjetas de crédito/débito, PayPal y transferencia bancaria. El pago es 100% seguro.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">¿Hay garantía de devolución?</div>
+            <div class="faq-answer">Sí, tienes 30 días de garantía. Si no estás satisfecho, Hotmart te devuelve el dinero sin preguntas.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">¿Cómo accedo a la comunidad?</div>
+            <div class="faq-answer">Después de tu compra recibirás el enlace del grupo privado de WhatsApp en tu email y junto con el libro.</div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Kleiner Suarez · Todos los derechos reservados</p>
+        <p style="margin-top: 8px;">Contacto: <a href="https://wa.me/593985037366">098 503 7366</a> · klener943@gmail.com</p>
+    </footer>
+
+</body>
+</html>
